@@ -280,30 +280,12 @@ const spots = [
 
 const cams = [
   {
-    slug: 'kugenuma-aquarium',
-    spotSlug: 'kugenuma',
-    nameJa: '鵠沼 水族館前',
-    nameEn: 'Kugenuma Aquarium Front',
-    nameZh: '鹄沼 水族馆前',
-    youtubeVideoId: null,
-    youtubeChannelId: null
-  },
-  {
     slug: 'kugenuma-enoshima',
     spotSlug: 'kugenuma',
     nameJa: '江の島ズーム',
     nameEn: 'Enoshima Zoom',
     nameZh: '江之岛特写',
     youtubeVideoId: 'ywXRfMLuw78',
-    youtubeChannelId: null
-  },
-  {
-    slug: 'shichirigahama-kamakura-koukou',
-    spotSlug: 'shichirigahama',
-    nameJa: '鎌倉高校前',
-    nameEn: 'Kamakura Koko Mae (Slam Dunk crossing)',
-    nameZh: '镰仓高校前',
-    youtubeVideoId: 'wq5J3SZSdX8',
     youtubeChannelId: null
   },
   {
@@ -381,7 +363,13 @@ const staleCamSlugs = [
   // Not actually a live stream — the video is a 61-second recorded clip
   // dressed up with "ライブカメラ" in the title. Removed until we find
   // a real 辻堂 live feed.
-  'tsujido-beach'
+  'tsujido-beach',
+  // Upstream streams died (checked 2026-12-31): kugenuma-aquarium's
+  // stream ended ("This live stream recording is not available") and
+  // shichirigahama-kamakura-koukou's video went private. Re-add as fresh
+  // entries when we find replacement live sources.
+  'kugenuma-aquarium',
+  'shichirigahama-kamakura-koukou'
 ];
 
 async function main() {
